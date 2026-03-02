@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cloud Server Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>☁ Cloud Server Dashboard</h1>
+
+    <div class="servers">
+
+        <!-- Server 1 -->
+        <div class="server-card">
+            <h2>India-Mumbai-1</h2>
+            <p>Status: <span id="status1" class="running">Running</span></p>
+
+            <div class="stats">
+                <div class="stat">
+                    <h3>CPU</h3>
+                    <p id="cpu1">0%</p>
+                </div>
+
+                <div class="stat">
+                    <h3>RAM</h3>
+                    <p id="ram1">0%</p>
+                </div>
+            </div>
+
+            <button onclick="startServer(1)" class="start">Start</button>
+            <button onclick="stopServer(1)" class="stop">Stop</button>
+        </div>
+
+
+        <!-- Server 2 -->
+        <div class="server-card">
+            <h2>US-Virginia-2</h2>
+            <p>Status: <span id="status2" class="running">Running</span></p>
+
+            <div class="stats">
+                <div class="stat">
+                    <h3>CPU</h3>
+                    <p id="cpu2">0%</p>
+                </div>
+
+                <div class="stat">
+                    <h3>RAM</h3>
+                    <p id="ram2">0%</p>
+                </div>
+            </div>
+
+            <button onclick="startServer(2)" class="start">Start</button>
+            <button onclick="stopServer(2)" class="stop">Stop</button>
+        </div>
+
+
+        <!-- Server 3 -->
+        <div class="server-card">
+            <h2>Europe-Frankfurt-3</h2>
+            <p>Status: <span id="status3" class="running">Running</span></p>
+
+            <div class="stats">
+                <div class="stat">
+                    <h3>CPU</h3>
+                    <p id="cpu3">0%</p>
+                </div>
+
+                <div class="stat">
+                    <h3>RAM</h3>
+                    <p id="ram3">0%</p>
+                </div>
+            </div>
+
+            <button onclick="startServer(3)" class="start">Start</button>
+            <button onclick="stopServer(3)" class="stop">Stop</button>
+        </div>
+
+
+        <!-- Server 4 -->
+        <div class="server-card">
+            <h2>Asia-Singapore-4</h2>
+            <p>Status: <span id="status4" class="running">Running</span></p>
+
+            <div class="stats">
+                <div class="stat">
+                    <h3>CPU</h3>
+                    <p id="cpu4">0%</p>
+                </div>
+
+                <div class="stat">
+                    <h3>RAM</h3>
+                    <p id="ram4">0%</p>
+                </div>
+            </div>
+
+            <button onclick="startServer(4)" class="start">Start</button>
+            <button onclick="stopServer(4)" class="stop">Stop</button>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
